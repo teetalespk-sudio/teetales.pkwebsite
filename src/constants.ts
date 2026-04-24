@@ -50,6 +50,15 @@ export const DESIGNS: Design[] = [
   { id: 't6', name: 'Cyber Street', category: 'Trendy', image: 'https://images.unsplash.com/photo-1614850523296-d8c1af93d400?auto=format&fit=crop&q=80&w=400' },
   { id: 't7', name: 'Urban Glitch', category: 'Trendy', image: 'https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&q=80&w=400' },
   { id: 't8', name: 'Neon Tokyo', category: 'Trendy', image: 'https://images.unsplash.com/photo-1540959733332-e94e270b4052?auto=format&fit=crop&q=80&w=400' },
+  
+  // Teetales Originals
+  { id: 'tt1', name: 'Teetales Vibe 1', category: 'Trendy', image: '/designs/teetales-1.png' },
+  { id: 'tt2', name: 'Teetales Vibe 2', category: 'Trendy', image: '/designs/teetales-2.png' },
+  { id: 'tt3', name: 'Teetales Vibe 3', category: 'Trendy', image: '/designs/teetales-3.png' },
+  { id: 'tt4', name: 'Teetales Vibe 4', category: 'Trendy', image: '/designs/teetales-4.png' },
+  { id: 'tt5', name: 'Teetales Vibe 5', category: 'Trendy', image: '/designs/teetales-5.png' },
+  { id: 'tt6', name: 'Teetales Vibe 6', category: 'Trendy', image: '/designs/teetales-6.png' },
+  { id: 'tt7', name: 'Teetales Vibe 7', category: 'Trendy', image: '/designs/teetales-7.png' },
 ];
 
 export const PRODUCT_IMAGES = {
